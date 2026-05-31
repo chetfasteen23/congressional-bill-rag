@@ -20,29 +20,29 @@ This architecture allows the model to answer questions using current legislative
 
 ## Architecture
 User Query
-↓
+->
 Similarity Search (FAISS)
-↓
+->
 Relevant Bill Chunks Retrieved
-↓
+->
 Context + User Question
-↓
+->
 Local LLM (Ollama)
-↓
+->
 Generated Response
 
 
 ### Ingestion Pipeline
 Congress API
-↓
+->
 JSON Response
-↓
+->
 Document Normalization
-↓
+->
 Chunking
-↓
+->
 Embeddings
-↓
+->
 FAISS Vector Store
 
 
